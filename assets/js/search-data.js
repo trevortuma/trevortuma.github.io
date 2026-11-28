@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-measures",
+          title: "Measures",
+          description: "Survey measures of students&#39; mentoring experiences developed by Dr. Tuma and colleagues for use in research, evaluation, and educational practice.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/measures/";
+          },
         },{id: "nav-consulting",
           title: "Consulting",
           description: "I work with programs, departments, and research teams in higher education that want to evaluate their efforts, strengthen mentoring, or analyze educational data. I offer consulting in three areas.",

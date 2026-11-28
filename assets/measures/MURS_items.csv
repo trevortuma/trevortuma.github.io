@@ -1,0 +1,41 @@
+item_id,dimension,item_text,reverse_scored,response_scale
+MURS_01,Abusive supervision,My mentor was rude to me.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_02,Abusive supervision,My mentor belittled me.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_03,Abusive supervision,My mentor created an intimidating environment.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_04,Abusive supervision,My mentor was too harsh with their criticism.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_05,Abusive supervision,My mentor was passive aggressive.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_06,Abusive supervision,My mentor made me do excessive grunt work.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_07,Abusive supervision,My mentor made inappropriate comments about my personal life.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_08,Abusive supervision,My mentor was condescending.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_09,Abusive supervision,My mentor blamed me for their mistakes.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_10,Accessibility,My mentor gave me the attention I needed.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_11,Accessibility,My mentor was available when I needed them.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_12,Accessibility,My mentor was around to answer questions.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_13,Accessibility,My mentor made time to meet with me.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_14,Accessibility,My mentor responded when I contacted them.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_15,Technical support,My mentor helped me understand the purpose of research tasks.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_16,Technical support,My mentor gave me work that was the right level of difficulty for me.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_17,Technical support,My mentor was clear about how my performance was being evaluated.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_18,Technical support,My mentor gave me the right amount of work.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_19,Technical support,My mentor made sure I was prepared to do research tasks.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_20,Technical support,My mentor gave me enough guidance in my research.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_21,Technical support,My mentor gave me useful feedback on my work.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_22,Technical support,My mentor was clear about what they wanted me to do.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_23,Psychosocial support,My mentor was friendly.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_24,Psychosocial support,My mentor respected me.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_25,Psychosocial support,My mentor had faith in me.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_26,Psychosocial support,My mentor valued my contributions to the research.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_27,Psychosocial support,My mentor cared about me as a person.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_28,Psychosocial support,My mentor encouraged me.,yes,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_29,Interpersonal mismatch,My mentor and I had a tense relationship.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_30,Interpersonal mismatch,My mentor and I had incompatible personalities.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_31,Interpersonal mismatch,My mentor and I worked poorly together.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_32,Interpersonal mismatch,My mentor and I had difficulty getting along.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_33,Interpersonal mismatch,My mentor and I had incompatible communication styles.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_34,Unfair treatment,My mentor treated people unfairly based on their race/ethnicity.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_35,Unfair treatment,My mentor treated people unfairly based on their gender/sex.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_36,Unfair treatment,My mentor treated people unfairly based on their religion.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_37,Unfair treatment,My mentor treated people unfairly based on their sexual orientation.,no,1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree
+MURS_38,Sexual harassment,My mentor touched me without my permission.,no,"1 = Never; 2 = Less than monthly; 3 = Weekly; 4 = Daily (score 0 = Never, 1 = any other response)"
+MURS_39,Sexual harassment,My mentor made sexual remarks.,no,"1 = Never; 2 = Less than monthly; 3 = Weekly; 4 = Daily (score 0 = Never, 1 = any other response)"
+MURS_40,Sexual harassment,My mentor made sexual jokes.,no,"1 = Never; 2 = Less than monthly; 3 = Weekly; 4 = Daily (score 0 = Never, 1 = any other response)"
