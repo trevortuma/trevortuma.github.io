@@ -51,7 +51,7 @@
     {%- if entry.pages -%}, {{ entry.pages | replace: '--', '–' }}{%- endif -%}
     {%- if entry.note -%}. {{ entry.note }}{%- endif -%}
     {%- if entry.preprint == 'true' -%}
-      <span class="pub-preprint">Preprint, not peer reviewed</span>
+      <span class="pub-preprint">Preprint</span>
     {%- endif -%}
   </div>
 
@@ -63,7 +63,7 @@
         {%- else -%}
           {%- assign pdf_url = entry.pdf | prepend: '/assets/pdf/' | relative_url -%}
         {%- endif -%}
-        <a href="{{ pdf_url }}">PDF</a>
+        <a href="{{ pdf_url }}">PDF{% if entry.pdf_note %} ({{ entry.pdf_note }}){% endif %}</a>
       {%- endif -%}
       {%- if entry.pdf and entry.supp -%}<span class="pub-sep" aria-hidden="true">·</span>{%- endif -%}
       {%- if entry.supp -%}

@@ -28,11 +28,9 @@ layout: default
     {% endif %}
   </div>
 
-  {% if page.links %}
-    <ul class="home-links">
-      {% for l in page.links %}
-        <li><a href="{{ l.url | relative_url }}">{{ l.name }}</a></li>
-      {% endfor %}
-    </ul>
+  {% if page.social %}
+    <div class="social">
+      <div class="contact-icons">{% include social.liquid %}</div>
+    </div>
   {% endif %}
 </div>

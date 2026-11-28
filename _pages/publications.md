@@ -12,8 +12,7 @@ hide_header: true
 <h1 class="post-title">Publications &amp; Preprints</h1>
 
 <p class="pubs-intro">
-  Bold indicates my name. Preprints are marked and have not yet completed peer review.
-  For a current list, see my
+  Trevor T. Tuma is shown in bold. Preprints are marked. For a current list, see his
   <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar profile</a>.
 </p>
 

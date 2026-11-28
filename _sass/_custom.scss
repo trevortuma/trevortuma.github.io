@@ -23,30 +23,16 @@
   --global-footer-link-color: var(--site-text-muted);
 }
 
-$sans: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
-$mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+// Fonts: the theme default (Roboto) is used for text; titles in the publication list
+// use the browser's standard monospace font, as on the Marand Lab site.
+$mono: SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
 /* ---------- Base typography ---------- */
-
-html {
-  font-size: 17px;
-}
 
 body {
   background-color: #ffffff;
   color: var(--site-text);
-  font-family: $sans;
   line-height: 1.6;
-}
-
-h1,
-h2,
-h3,
-h4,
-.navbar,
-.post-title,
-.post-description {
-  font-family: $sans;
 }
 
 a {
@@ -436,4 +422,82 @@ footer.sticky-bottom {
     color: var(--site-text-muted);
     text-decoration: underline;
   }
+}
+
+/* ---------- Section images (research & consulting) ---------- */
+
+.research-overview {
+  padding-bottom: 1.5rem;
+
+  ol {
+    padding-left: 1.3rem;
+    margin-bottom: 0;
+  }
+  li {
+    margin-bottom: 0.35rem;
+  }
+}
+
+.research-area,
+.research-overview {
+  display: flow-root; // contain floated images
+}
+
+.research-figure {
+  width: 38%;
+  max-width: 330px;
+  margin: 0.35rem 0 1rem;
+
+  img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+  }
+
+  &.right {
+    float: right;
+    margin-left: 1.75rem;
+  }
+  &.left {
+    float: left;
+    margin-right: 1.75rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .research-figure,
+  .research-figure.left,
+  .research-figure.right {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 1rem;
+  }
+}
+
+/* Homepage social icons */
+.home .social {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--site-rule);
+  text-align: center;
+
+  .contact-icons a {
+    color: var(--site-text-muted);
+    font-size: 2rem;
+    margin: 0 0.6rem;
+
+    &:hover {
+      color: var(--site-accent);
+      text-decoration: none;
+    }
+  }
+}
+
+// Keep list bullets clear of floated images
+.research-area ul,
+.research-overview ol {
+  overflow: hidden;
 }

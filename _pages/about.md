@@ -12,34 +12,24 @@ profile:
     John A. Burns School of Medicine<br>
     University of Hawaiʻi at Mānoa
 
-# Text links shown under the biography (edit or remove as needed)
-links:
-  - name: Google Scholar
-    url: https://scholar.google.com/citations?user=rJ6KVd8AAAAJ
-  - name: ORCID
-    url: https://orcid.org/0009-0004-3916-3437
-  - name: LinkedIn
-    url: https://www.linkedin.com/in/trevor-tuma-phd-416448b2
-  - name: GitHub
-    url: https://github.com/trevortuma
-  - name: Contact
-    url: /contact/
+# Icon links (email, Scholar, ORCID, LinkedIn, GitHub) come from _data/socials.yml
+social: true
 ---
 
-Trevor studies how relationships and learning environments shape who thrives in science. His research draws on organizational, social, and educational psychology to understand how mentoring relationships, instructors, and educational environments influence students' learning, career development, motivation, persistence, and well-being in STEM.
+Trevor is currently a postdoctoral researcher in the Department of Native Hawaiian Health at the John A. Burns School of Medicine, University of Hawaiʻi at Mānoa.
 
-Much of his work focuses on mentoring in research training. He has examined what makes mentoring relationships work, how and why they go wrong, and how to measure the full range of students' mentoring experiences. He also develops and tests interventions that help students and faculty build more productive mentoring relationships. A second line of work examines how students' motivation, social networks, and classroom experiences relate to their decisions to pursue and persist in STEM careers. His studies use longitudinal designs, randomized field experiments, measure development, and qualitative interviews, and he publishes in journals read by life scientists, educators, and education researchers so that findings can inform how we train the next generation of scientists.
+Trevor received his B.A. with honors and a double major in Biology and Environmental Science from Whittier College in 2018, and his Ph.D. in Forest Biology from the Warnell School of Forestry & Natural Resources at the University of Georgia in 2023. Trained as a tree biotechnologist, he shifted his focus to generating knowledge on how educational environments can best support the growth of students. He then completed his first postdoctoral position as a National Science Foundation STEM Education Postdoctoral Research Fellow in the Department of Biochemistry & Molecular Biology at the University of Georgia. In his current position at the John A. Burns School of Medicine, he studies how artificial intelligence can be used to help address physician workforce shortages in rural communities, work that brings his expertise in training and career pathways to one of the most pressing challenges facing health care today.
 
-Trevor earned his BA in Biology and Environmental Science from Whittier College. He completed his PhD at the University of Georgia, where his doctoral research spanned tree biotechnology and biology education and was supported by an NSF Graduate Research Fellowship. He remained at the University of Georgia for his first postdoctoral position as an NSF STEM Education Postdoctoral Research Fellow in the Department of Biochemistry & Molecular Biology.
+With support from the National Science Foundation and the National Institutes of Health, his research examines the individual, interpersonal, contextual, and systemic variables that support or hinder students' career decision-making, well-being, achievement, and persistence in Science, Technology, Engineering, and Mathematics (STEM) fields. His research applies theory and methods from organizational, social, and educational psychology to STEM education, with the goals of enhancing career development, fostering inclusive excellence, and elevating the well-being of students in STEM fields. His research utilizes a variety of study designs (e.g., longitudinal, experimental, descriptive, measurement development) and both quantitative (e.g., structural equation modeling, multilevel modeling) and qualitative (e.g., interviews, content analysis) methodological approaches.
 
-Trevor is now a postdoctoral researcher in the Department of Native Hawaiian Health at the John A. Burns School of Medicine, University of Hawaiʻi at Mānoa. There, he studies how artificial intelligence can help address physician workforce shortages in rural communities, where access to care often depends on whether clinicians can be recruited, trained, and supported in place. The work extends his expertise in training and career pathways to one of health care's most pressing workforce challenges, applying emerging technologies where they can do the most good.
+Dr. Tuma's research has been published in multiple peer-reviewed biology and biology education journals, and has resulted in numerous presentations at the Society for the Advancement of Biology Education Research (SABER), the American Educational Research Association (AERA), and Understanding Interventions (UI) that Broaden Participation in Science Careers Conferences. In addition to scholarly publications, his research has also received attention from outlets such as Inside Higher Ed, The Chronicle of Evidence-Based Mentoring, and Science Magazine.
 
-Outside of research, Trevor enjoys surfing, hiking, spending time with his dog, and practicing hot and vinyasa yoga. Despite four years as an NCAA swimmer at Whittier College, he remains a decidedly mid surfer.
+Outside of academia, you can find him surfing, hiking, spending time with his dog, eating chocolate, and practicing hot bikram and vinyasa yoga, all at a decidedly mid level of skill (the chocolate eating excepted).
 
 <h2 class="home-section">Research interests</h2>
 
 - [Mentoring relationships in research training]({{ '/research/#mentoring' | relative_url }})
-- [Motivation and career development in STEM]({{ '/research/#motivation' | relative_url }})
+- [Motivation and career decision-making]({{ '/research/#motivation' | relative_url }})
 - [Instructional environments and student learning]({{ '/research/#instruction' | relative_url }})
 - [Interventions in higher education]({{ '/research/#interventions' | relative_url }})
 - [Measurement and research methods]({{ '/research/#measurement' | relative_url }})
