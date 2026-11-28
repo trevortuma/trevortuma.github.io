@@ -14,4 +14,4 @@ All photos are CC0 / public domain (no attribution required); sources recorded f
 | mentoring-pd.jpg | https://stocksnap.io/photo/business-meeting-SSKSJIBMMP |
 | analysis.jpg | https://stocksnap.io/photo/laptop-apple-BUFBDV2NQW |
 | poplar.jpg | UGA Today, Oct 2022 (photo by Kristen Morales, University of Georgia), https://news.uga.edu/project-examines-how-trees-cells-work-during-winter-dormancy/ — not CC0; credited on the page |
-| banner-diamondhead.jpg | "Skyline, Honolulu, Oahu, Hawaii" by Carol M. Highsmith, public domain (Library of Congress, LCCN 2010630461), https://commons.wikimedia.org/wiki/File:Skyline,_Honolulu,_Oahu,_Hawaii_LCCN2010630461.tif |
+| banner-diamondhead-lookout.jpg | "Hawaii in April 1998 (36)" by Dennis Sylvester Hurd, CC0, https://commons.wikimedia.org/wiki/File:Hawaii_in_April_1998_(36)_(51241754144).jpg |

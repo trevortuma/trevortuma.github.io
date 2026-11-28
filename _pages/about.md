@@ -4,8 +4,8 @@ title: Home
 permalink: /
 
 banner:
-  image: banner-diamondhead.jpg
-  alt: Diamond Head rising above Waikīkī Beach, Honolulu
+  image: banner-diamondhead-lookout.jpg
+  alt: View of Waikīkī and Honolulu from the Diamond Head summit lookout
 
 profile:
   image: headshot.jpg
