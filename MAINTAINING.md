@@ -26,6 +26,8 @@ only installed on GitHub's build server), so you do not need to install it.
 | Paper PDFs and supplements | `assets/pdf/papers/` |
 | Consulting | `_pages/consulting.md` |
 | Teaching | `_pages/teaching.md` |
+| Measures page text | `_pages/measures.md` |
+| Measure items (page list) | `_data/measures.yml` (forms and CSVs in `assets/measures/` must be regenerated if items change) |
 | Email, mailing address, map | front matter at the top of `_pages/contact.md` |
 | Scholar / ORCID / LinkedIn / GitHub IDs | `_data/socials.yml` |
 | Colors and typography | `_sass/_custom.scss` (accent color: `--site-accent`) |

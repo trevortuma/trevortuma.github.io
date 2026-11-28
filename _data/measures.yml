@@ -1,0 +1,73 @@
+# Items for the Measures page, printable forms, and CSV downloads.
+# MURS: Limeri et al. (2024), CBE—Life Sciences Education, 23(2), ar26, Table 2.
+# MERGE items are not posted publicly (available by email request).
+
+murs:
+  name: Mentoring in Undergraduate Research Survey (MURS)
+  short: MURS
+  n_items: 40
+  scale: "1 = Strongly disagree, 2 = Somewhat disagree, 3 = Neither agree nor disagree, 4 = Somewhat agree, 5 = Strongly agree"
+  dimensions:
+    - name: Abusive supervision
+      reverse: false
+      items:
+        - My mentor was rude to me.
+        - My mentor belittled me.
+        - My mentor created an intimidating environment.
+        - My mentor was too harsh with their criticism.
+        - My mentor was passive aggressive.
+        - My mentor made me do excessive grunt work.
+        - My mentor made inappropriate comments about my personal life.
+        - My mentor was condescending.
+        - My mentor blamed me for their mistakes.
+    - name: Accessibility
+      reverse: true
+      items:
+        - My mentor gave me the attention I needed.
+        - My mentor was available when I needed them.
+        - My mentor was around to answer questions.
+        - My mentor made time to meet with me.
+        - My mentor responded when I contacted them.
+    - name: Technical support
+      reverse: true
+      items:
+        - My mentor helped me understand the purpose of research tasks.
+        - My mentor gave me work that was the right level of difficulty for me.
+        - My mentor was clear about how my performance was being evaluated.
+        - My mentor gave me the right amount of work.
+        - My mentor made sure I was prepared to do research tasks.
+        - My mentor gave me enough guidance in my research.
+        - My mentor gave me useful feedback on my work.
+        - My mentor was clear about what they wanted me to do.
+    - name: Psychosocial support
+      reverse: true
+      items:
+        - My mentor was friendly.
+        - My mentor respected me.
+        - My mentor had faith in me.
+        - My mentor valued my contributions to the research.
+        - My mentor cared about me as a person.
+        - My mentor encouraged me.
+    - name: Interpersonal mismatch
+      reverse: false
+      items:
+        - My mentor and I had a tense relationship.
+        - My mentor and I had incompatible personalities.
+        - My mentor and I worked poorly together.
+        - My mentor and I had difficulty getting along.
+        - My mentor and I had incompatible communication styles.
+    - name: Unfair treatment
+      reverse: false
+      items:
+        - My mentor treated people unfairly based on their race/ethnicity.
+        - My mentor treated people unfairly based on their gender/sex.
+        - My mentor treated people unfairly based on their religion.
+        - My mentor treated people unfairly based on their sexual orientation.
+    - name: Sexual harassment
+      reverse: false
+      frequency: true
+      items:
+        - My mentor touched me without my permission.
+        - My mentor made sexual remarks.
+        - My mentor made sexual jokes.
+

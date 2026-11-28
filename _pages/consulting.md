@@ -7,7 +7,7 @@ description: >
   that want to evaluate their efforts, strengthen mentoring, or analyze
   educational data. I offer consulting in three areas.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 <section class="research-area" markdown="1">

@@ -525,3 +525,61 @@ footer.sticky-bottom {
     font-size: 2.7rem;
   }
 }
+
+/* ---------- Measures ---------- */
+
+.measure-toc {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.research-area h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.measure-downloads {
+  font-size: 0.95rem;
+  margin: 0.75rem 0 0.5rem;
+}
+
+.measure-items {
+  margin: 1.25rem 0;
+  border-top: 1px solid var(--site-rule);
+  border-bottom: 1px solid var(--site-rule);
+  padding: 0.75rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--site-accent);
+  }
+
+  h4 {
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin: 1rem 0 0.35rem;
+  }
+
+  ol {
+    margin-bottom: 0;
+    padding-left: 1.6rem;
+  }
+
+  li {
+    margin-bottom: 0.15rem;
+  }
+}
+
+.measure-note {
+  color: var(--site-text-muted);
+  font-weight: 400;
+  font-size: 0.88em;
+}
+
+.measure-cite {
+  font-size: 0.9rem;
+  color: var(--site-text-muted);
+}

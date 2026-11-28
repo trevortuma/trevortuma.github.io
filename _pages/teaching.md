@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: Teaching
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 <section class="research-area" markdown="1">
