@@ -171,6 +171,8 @@ kramdown:
 include: ["_pages", "_scripts"]
 exclude:
   - bin/
+  - MAINTAINING.md
+  - _config_local.yml
   - CONTRIBUTING.md
   - CUSTOMIZE.md
   - Dockerfile
