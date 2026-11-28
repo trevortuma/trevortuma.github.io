@@ -46,12 +46,6 @@ only installed on GitHub's build server), so you do not need to install it.
 
 Entries are grouped by year and sorted newest first automatically.
 
-## Update your CV
-
-Save your CV as `assets/pdf/Tuma_CV.pdf`. A "CV (PDF)" link appears automatically on the
-homepage. To update it, replace that file with the new version (same filename).
-Remove personal phone numbers and references' contact details before posting.
-
 ## Publish changes
 
 Changes go live when they are pushed to the `main` branch; GitHub Actions builds the

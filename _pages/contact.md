@@ -6,16 +6,15 @@ nav: true
 nav_order: 6
 
 # ---- Edit contact details here -------------------------------------------
-# TODO (Trevor): confirm email, suite/room number, and mailing address.
-email: trevor.tuma@uga.edu
+email: ttuma@hawaii.edu
 address:
   - Trevor T. Tuma, PhD
   - Department of Native Hawaiian Health
   - John A. Burns School of Medicine
-  - University of Hawaiʻi at Mānoa
-  - 677 Ala Moana Boulevard
-  - Honolulu, HI 96813
-map_query: 677 Ala Moana Blvd, Honolulu, HI 96813
+  - Medical Education Building
+  - 651 Ilalo Street
+  - Honolulu, Hawaiʻi 96813
+map_query: John A. Burns School of Medicine, 651 Ilalo St, Honolulu, HI 96813
 # ---------------------------------------------------------------------------
 ---
 

@@ -33,11 +33,6 @@ layout: default
       {% for l in page.links %}
         <li><a href="{{ l.url | relative_url }}">{{ l.name }}</a></li>
       {% endfor %}
-      {% comment %} A "CV" link appears automatically once assets/pdf/Tuma_CV.pdf exists. {% endcomment %}
-      {% assign cv_file = site.static_files | where: 'path', '/assets/pdf/Tuma_CV.pdf' | first %}
-      {% if cv_file %}
-        <li><a href="{{ cv_file.path | relative_url }}">CV (PDF)</a></li>
-      {% endif %}
     </ul>
   {% endif %}
 </div>
