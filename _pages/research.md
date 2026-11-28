@@ -14,10 +14,10 @@ nav_order: 2
   <img src="{{ '/assets/img/photos/overview.jpg' | relative_url }}" alt="A student reading at a table in a quiet study space" loading="lazy">
 </figure>
 
-Many students come to college ready to succeed in science, yet some leave their major, switch fields, or choose careers outside of science for reasons that have little to do with their abilities. The path to becoming a scientist involves many decisions, from whether to ask a question in class or join a research lab to whether to pursue graduate school or a research career. Trevor's research examines how relationships and social interactions shape these decisions, and with them students' learning and success in STEM. Mentors, instructors, peers, and family can draw students toward science or push them away. His work currently focuses on three goals:
+Trevor's research examines how relationships and social interactions shape students' learning and success in STEM. On the path to a science career, students make many decisions, from whether to go to office hours or join a research lab to whether to stay in a major or pursue a PhD. These decisions depend on more than ability. The mentors who guide students' research, the instructors who teach their courses, and the peers and family members who advise them can draw students toward science or push them away. His work studies these relationships in undergraduate courses, undergraduate research experiences, and doctoral training, and how they shape students' motivation, well-being, and persistence. It focuses on three goals:
 
 1. Understand how relationships with mentors, instructors, peers, and family shape students' motivation, learning, well-being, and educational and career decisions.
-2. Develop and test practical interventions that help students and faculty build more productive mentoring and learning relationships.
+2. Develop and test practical interventions that help students and faculty build more productive relationships.
 3. Develop rigorous measures and methods for studying relationships and their consequences as they unfold over time.
 
 </section>
@@ -66,7 +66,7 @@ Students' beliefs about their abilities and the value of science shape whether t
   <img src="{{ '/assets/img/photos/instruction.jpg' | relative_url }}" alt="Students seated in a large lecture hall" loading="lazy">
 </figure>
 
-Instructors shape the classroom experience well beyond the content they teach. This work examines how instructor behaviors and classroom interactions relate to students' emotions and engagement in undergraduate science courses, including instructors' use of humor in lab courses. It also produces classroom materials for teaching biology.
+Instructors shape the classroom experience well beyond the content they teach. This work examines how instructor behaviors and classroom interactions relate to students' emotions and engagement in undergraduate science courses. It also produces classroom materials for teaching biology.
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#allen2025funny' | relative_url }}">Allen et al., 2025</a> ·
@@ -76,13 +76,13 @@ Instructors shape the classroom experience well beyond the content they teach. T
 
 <section class="research-area" id="interventions" markdown="1">
 
-## Interventions in higher education
+## Interventions to improve mentoring relationships
 
 <figure class="research-figure right">
   <img src="{{ '/assets/img/photos/interventions.jpg' | relative_url }}" alt="A whiteboard with a weekly plan and sticky notes" loading="lazy">
 </figure>
 
-This work translates principles from relationship science and educational psychology into brief, practical interventions and tests them with randomized designs. Examples include a perspective-getting intervention that helps doctoral students understand their mentors' points of view, and a professional development intervention that equips faculty mentors to manage conflict with their doctoral students.
+Working with doctoral students and faculty in the life sciences, Trevor develops interventions that help mentors and mentees understand each other's perspectives and navigate conflict in their relationships. These interventions draw on relationship science and educational psychology and are tested in randomized trials. The goal of all of these interventions is to improve the quality of mentoring relationships so that students can thrive in research training and pursue the careers they choose.
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#tuma2025seeing' | relative_url }}">Tuma et al., 2025</a> ·
@@ -92,13 +92,13 @@ This work translates principles from relationship science and educational psycho
 
 <section class="research-area" id="measurement" markdown="1">
 
-## Measurement and research methods
+## Measurement and research design
 
 <figure class="research-figure left">
   <img src="{{ '/assets/img/photos/measurement.jpg' | relative_url }}" alt="Hands taking notes beside laptops" loading="lazy">
 </figure>
 
-Strong conclusions depend on strong measures. This work develops and validates survey measures of students' mentoring experiences and provides guidance on measurement validity for education researchers and practitioners. It uses longitudinal designs, structural equation and multilevel modeling, and latent state-trait models to study how relationships change over time.
+Strong conclusions depend on strong measures and study designs. This work aims to improve the quality of the measurement tools and study designs used across the STEM education research community, so that researchers can draw stronger inferences from their data. It includes developing and validating measures of students' mentoring experiences and providing practical guidance on measurement validity in educational research.
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#limeri2024murs' | relative_url }}">Limeri et al., 2024</a> ·
@@ -113,7 +113,6 @@ Strong conclusions depend on strong measures. This work develops and validates s
 
 <figure class="research-figure right">
   <img src="{{ '/assets/img/photos/poplar.jpg' | relative_url }}" alt="Young poplar trees growing in pots at a research site" loading="lazy">
-  <figcaption>Poplar trees from the Tsai lab. Photo: Kristen Morales, University of Georgia.</figcaption>
 </figure>
 
 During his doctoral training in tree biotechnology, Trevor used genome-edited poplar to study how sucrose transport shapes seasonal growth, stress responses, biomass production, and reproduction, including in multi-year field studies.

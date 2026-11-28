@@ -2,55 +2,43 @@
 layout: default
 ---
 {%- comment -%}
-  Homepage layout. Text comes from _pages/about.md; the photo and position
-  lines come from its front matter (profile:).
+  Homepage layout. Banner, photo, name and position come from the front matter
+  of _pages/about.md; the biography is the page content.
 {%- endcomment -%}
 <div class="post home">
-  <div class="home-intro">
-    <div class="home-text">
-      <h1 class="home-name">{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% if page.profile.credential %}, {{ page.profile.credential }}{% endif %}</h1>
-      {% if page.profile.position %}
-        <p class="home-position">{{ page.profile.position | markdownify | remove: '<p>' | remove: '</p>' }}</p>
-      {% endif %}
-      <div class="home-bio">{{ content }}</div>
-    </div>
+  {% if page.banner.image %}
+    <figure class="home-banner">
+      <img
+        src="{{ page.banner.image | prepend: '/assets/img/photos/' | relative_url }}"
+        alt="{{ page.banner.alt }}"
+        loading="eager"
+      >
+      {% if page.banner.credit %}<figcaption>{{ page.banner.credit }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
 
-    {% if page.profile.image %}
-      <figure class="home-photo">
+  <div class="home-intro">
+    <aside class="home-card">
+      {% if page.profile.image %}
         <img
+          class="home-headshot"
           src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
           alt="Portrait of {{ site.first_name }} {{ site.last_name }}"
           width="400"
           height="400"
           loading="eager"
         >
-      </figure>
-    {% endif %}
+      {% endif %}
+      <h1 class="home-name">{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% if page.profile.credential %}, {{ page.profile.credential }}{% endif %}</h1>
+      {% if page.profile.position %}
+        <p class="home-position">{{ page.profile.position | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+      {% endif %}
+    </aside>
+
+    <div class="home-text">
+      <div class="home-bio">{{ content }}</div>
+    </div>
   </div>
-
-  {% if page.areas %}
-    <section class="home-block">
-      <h2 class="home-section"><a href="{{ '/research/' | relative_url }}">Research</a></h2>
-      <div class="area-grid">
-        {% for a in page.areas %}
-          <a class="area-tile" href="{{ a.url | relative_url }}">
-            <img src="{{ a.image | prepend: '/assets/img/photos/' | relative_url }}" alt="" loading="lazy">
-            <span>{{ a.title }}</span>
-          </a>
-        {% endfor %}
-      </div>
-    </section>
-  {% endif %}
-
-  {% if page.recent_publications %}
-    <section class="home-block">
-      <h2 class="home-section"><a href="{{ '/publications/' | relative_url }}">Recent publications</a></h2>
-      <div class="publications recent">
-        {% bibliography --max 3 --group_by none %}
-      </div>
-      <p class="home-more"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
-    </section>
-  {% endif %}
 
   {% if page.social %}
     <div class="social">
