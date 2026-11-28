@@ -13,3 +13,4 @@ All photos are CC0 / public domain (no attribution required); sources recorded f
 | evaluation.jpg | https://stocksnap.io/photo/team-meeting-JBW2PXDOL6 |
 | mentoring-pd.jpg | https://stocksnap.io/photo/business-meeting-SSKSJIBMMP |
 | analysis.jpg | https://stocksnap.io/photo/laptop-apple-BUFBDV2NQW |
+| poplar.jpg | UGA Today, Oct 2022 (photo by Kristen Morales, University of Georgia), https://news.uga.edu/project-examines-how-trees-cells-work-during-winter-dormancy/ — not CC0; credited on the page |

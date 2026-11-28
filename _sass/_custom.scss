@@ -485,9 +485,7 @@ footer.sticky-bottom {
   text-align: center;
 
   .contact-icons a {
-    color: var(--site-text-muted);
-    font-size: 2rem;
-    margin: 0 0.6rem;
+    color: var(--site-text);
 
     &:hover {
       color: var(--site-accent);
@@ -500,4 +498,93 @@ footer.sticky-bottom {
 .research-area ul,
 .research-overview ol {
   overflow: hidden;
+}
+
+/* ---------- Homepage blocks ---------- */
+
+.home-block {
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--site-rule);
+
+  h2.home-section {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+    margin-bottom: 1rem;
+
+    a {
+      color: var(--site-text);
+    }
+  }
+}
+
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 1.1rem;
+}
+
+.area-tile {
+  display: block;
+  color: var(--site-text);
+
+  img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+    border-radius: 2px;
+    transition: opacity 0.15s ease;
+  }
+
+  span {
+    display: block;
+    margin-top: 0.45rem;
+    font-weight: 500;
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+    color: var(--site-accent);
+
+    img {
+      opacity: 0.85;
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.publications.recent {
+  margin-top: 0;
+
+  ol.bibliography li {
+    margin-bottom: 1.1rem;
+  }
+}
+
+.home-more {
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.research-figure figcaption {
+  font-size: 0.8rem;
+  color: var(--site-text-muted);
+  margin-top: 0.35rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 575.98px) {
+  .home .social .contact-icons {
+    font-size: 2.7rem;
+  }
 }

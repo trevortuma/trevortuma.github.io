@@ -111,6 +111,11 @@ Strong conclusions depend on strong measures. This work develops and validates s
 
 ## Earlier work: tree biology
 
+<figure class="research-figure right">
+  <img src="{{ '/assets/img/photos/poplar.jpg' | relative_url }}" alt="Young poplar trees growing in pots at a research site" loading="lazy">
+  <figcaption>Poplar trees from the Tsai lab. Photo: Kristen Morales, University of Georgia.</figcaption>
+</figure>
+
 During his doctoral training in tree biotechnology, Trevor used genome-edited poplar to study how sucrose transport shapes seasonal growth, stress responses, biomass production, and reproduction, including in multi-year field studies.
 
 <p class="related-pubs">Related work:

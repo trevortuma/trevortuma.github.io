@@ -14,7 +14,7 @@ Trevor has taught introductory biology at the University of Georgia for both maj
 
 <section class="research-area" markdown="1">
 
-## Teaching materials
+## Peer-reviewed teaching materials
 
 Tuma, T. T., Johnson, A. M., & Brickman, P. (2026). How do selective serotonin reuptake inhibitors effect metabolism? A lesson for teaching non-majors about enzymes and metabolic pathways. *CourseSource*, 13. [https://doi.org/10.24918/cs.2026.41](https://doi.org/10.24918/cs.2026.41)
 

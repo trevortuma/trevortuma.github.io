@@ -12,7 +12,7 @@ hide_header: true
 <h1 class="post-title">Publications &amp; Preprints</h1>
 
 <p class="pubs-intro">
-  Trevor T. Tuma is shown in bold. Preprints are marked. For a current list, see his
+  Preprints are marked. For a current list, see his
   <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar profile</a>.
 </p>
 

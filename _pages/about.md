@@ -14,6 +14,29 @@ profile:
 
 # Icon links (email, Scholar, ORCID, LinkedIn, GitHub) come from _data/socials.yml
 social: true
+
+# Research-area tiles on the homepage (image in assets/img/photos/)
+areas:
+  - title: Mentoring relationships
+    image: mentoring.jpg
+    url: /research/#mentoring
+  - title: Motivation and career decision-making
+    image: motivation.jpg
+    url: /research/#motivation
+  - title: Instructional environments
+    image: instruction.jpg
+    url: /research/#instruction
+  - title: Interventions in higher education
+    image: interventions.jpg
+    url: /research/#interventions
+  - title: Measurement and methods
+    image: measurement.jpg
+    url: /research/#measurement
+  - title: Tree biology
+    image: poplar.jpg
+    url: /research/#plant-biology
+
+recent_publications: true # show the 3 newest papers (number set in _layouts/about.liquid)
 ---
 
 Trevor is currently a postdoctoral researcher in the Department of Native Hawaiian Health at the John A. Burns School of Medicine, University of Hawaiʻi at Mānoa.
@@ -25,11 +48,3 @@ With support from the National Science Foundation and the National Institutes of
 Dr. Tuma's research has been published in multiple peer-reviewed biology and biology education journals, and has resulted in numerous presentations at the Society for the Advancement of Biology Education Research (SABER), the American Educational Research Association (AERA), and Understanding Interventions (UI) that Broaden Participation in Science Careers Conferences. In addition to scholarly publications, his research has also received attention from outlets such as Inside Higher Ed, The Chronicle of Evidence-Based Mentoring, and Science Magazine.
 
 Outside of academia, you can find him surfing, hiking, spending time with his dog, eating chocolate, and practicing hot bikram and vinyasa yoga, all at a decidedly mid level of skill (the chocolate eating excepted).
-
-<h2 class="home-section">Research interests</h2>
-
-- [Mentoring relationships in research training]({{ '/research/#mentoring' | relative_url }})
-- [Motivation and career decision-making]({{ '/research/#motivation' | relative_url }})
-- [Instructional environments and student learning]({{ '/research/#instruction' | relative_url }})
-- [Interventions in higher education]({{ '/research/#interventions' | relative_url }})
-- [Measurement and research methods]({{ '/research/#measurement' | relative_url }})
