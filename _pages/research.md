@@ -14,7 +14,7 @@ nav_order: 2
   <img src="{{ '/assets/img/photos/overview.jpg' | relative_url }}" alt="A student reading at a table in a quiet study space" loading="lazy">
 </figure>
 
-Trevor's research examines how relationships and social interactions shape students' learning and success in STEM. On the path to a science career, students make many decisions, from whether to go to office hours or join a research lab to whether to stay in a major or pursue a PhD. These decisions depend on more than ability. The mentors who guide students' research, the instructors who teach their courses, and the peers and family members who advise them can draw students toward science or push them away. His work studies these relationships in undergraduate courses, undergraduate research experiences, and doctoral training, and how they shape students' motivation, well-being, and persistence. It focuses on three goals:
+Dr. Tuma's research examines how relationships and social interactions shape students' learning and success in STEM. On the path to a science career, students make many decisions, from whether to go to office hours or join a research lab to whether to stay in a major or pursue a PhD. These decisions depend on more than ability. The mentors who guide students' research, the instructors who teach their courses, and the peers and family members who advise them can draw students toward science or push them away. His work studies these relationships in undergraduate courses, undergraduate research experiences, and doctoral training, and how they shape students' motivation, well-being, and persistence. It focuses on three goals:
 
 1. Understand how relationships with mentors, instructors, peers, and family shape students' motivation, learning, well-being, and educational and career decisions.
 2. Develop and test practical interventions that help students and faculty build more productive relationships.
@@ -82,7 +82,7 @@ Instructors shape the classroom experience well beyond the content they teach. T
   <img src="{{ '/assets/img/photos/interventions.jpg' | relative_url }}" alt="A whiteboard with a weekly plan and sticky notes" loading="lazy">
 </figure>
 
-Working with doctoral students and faculty in the life sciences, Trevor develops interventions that help mentors and mentees understand each other's perspectives and navigate conflict in their relationships. These interventions draw on relationship science and educational psychology and are tested in randomized trials. The goal of all of these interventions is to improve the quality of mentoring relationships so that students can thrive in research training and pursue the careers they choose.
+Working with doctoral students and faculty in the life sciences, Dr. Tuma develops interventions that help mentors and mentees understand each other's perspectives and navigate conflict in their relationships. These interventions draw on relationship science and educational psychology and are tested in randomized trials. The goal of all of these interventions is to improve the quality of mentoring relationships so that students can thrive in research training and pursue the careers they choose.
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#tuma2025seeing' | relative_url }}">Tuma et al., 2025</a> ·
@@ -115,7 +115,7 @@ Strong conclusions depend on strong measures and study designs. This work aims t
   <img src="{{ '/assets/img/photos/poplar.jpg' | relative_url }}" alt="Young poplar trees growing in pots at a research site" loading="lazy">
 </figure>
 
-During his doctoral training in tree biotechnology, Trevor used genome-edited poplar to study how sucrose transport shapes seasonal growth, stress responses, biomass production, and reproduction, including in multi-year field studies.
+During his doctoral training in tree biotechnology, Dr. Tuma used genome-edited poplar to study how sucrose transport shapes seasonal growth, stress responses, biomass production, and reproduction, including in multi-year field studies.
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#harding2022starch' | relative_url }}">Harding et al., 2022</a> ·

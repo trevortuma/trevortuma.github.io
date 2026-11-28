@@ -32,7 +32,7 @@ map_query: John A. Burns School of Medicine, 651 Ilalo St, Honolulu, HI 96813
     <ul class="plain-list">
       <li><a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a></li>
       <li><a href="https://orcid.org/{{ site.data.socials.orcid_id }}">ORCID</a></li>
-      <li><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a></li>
+      {% if site.data.socials.linkedin_username %}<li><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a></li>{% endif %}
       <li><a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a></li>
     </ul>
   </div>

@@ -47,8 +47,6 @@
 
   <div class="pub-venue">
     {%- if entry.journal -%}<em>{{ entry.journal }}</em>{%- endif -%}
-    {%- if entry.volume -%}, {{ entry.volume }}{%- if entry.number -%}({{ entry.number }}){%- endif -%}{%- endif -%}
-    {%- if entry.pages -%}, {{ entry.pages | replace: '--', '–' }}{%- endif -%}
     {%- if entry.note -%}. {{ entry.note }}{%- endif -%}
     {%- if entry.preprint == 'true' -%}
       <span class="pub-preprint">Preprint</span>
@@ -65,14 +63,23 @@
         {%- endif -%}
         <a href="{{ pdf_url }}">PDF{% if entry.pdf_note %} ({{ entry.pdf_note }}){% endif %}</a>
       {%- endif -%}
-      {%- if entry.pdf and entry.supp -%}<span class="pub-sep" aria-hidden="true">·</span>{%- endif -%}
       {%- if entry.supp -%}
-        {%- if entry.supp contains '://' -%}
-          {%- assign supp_url = entry.supp -%}
-        {%- else -%}
-          {%- assign supp_url = entry.supp | prepend: '/assets/pdf/' | relative_url -%}
-        {%- endif -%}
-        <a href="{{ supp_url }}">Supplemental Materials</a>
+        {%- assign supp_files = entry.supp | split: ';' -%}
+        {%- assign n_data = 0 -%}
+        {%- for f in supp_files -%}{%- if f contains '.xlsx' or f contains '.csv' -%}{%- assign n_data = n_data | plus: 1 -%}{%- endif -%}{%- endfor -%}
+        {%- assign data_i = 0 -%}
+        {%- for raw_f in supp_files -%}
+          {%- assign f = raw_f | strip -%}
+          {%- if f contains '://' -%}{%- assign supp_url = f -%}{%- else -%}{%- assign supp_url = f | prepend: '/assets/pdf/' | relative_url -%}{%- endif -%}
+          {%- if f contains '.xlsx' or f contains '.csv' -%}
+            {%- assign data_i = data_i | plus: 1 -%}
+            {%- capture supp_label -%}Supplemental Data{% if n_data > 1 %} {{ data_i }}{% endif %} (Excel){%- endcapture -%}
+          {%- else -%}
+            {%- assign supp_label = 'Supplemental Materials' -%}
+          {%- endif -%}
+          {%- if entry.pdf or forloop.first == false -%}<span class="pub-sep" aria-hidden="true">·</span>{%- endif -%}
+          <a href="{{ supp_url }}">{{ supp_label }}</a>
+        {%- endfor -%}
       {%- endif -%}
     </div>
   {%- endif -%}

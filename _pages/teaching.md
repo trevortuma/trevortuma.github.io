@@ -8,7 +8,7 @@ nav_order: 5
 
 <section class="research-area" markdown="1">
 
-Trevor has taught introductory biology at the University of Georgia for both majors and non-majors, serving as an invited guest instructor in large-enrollment lecture courses, a laboratory instructor of record, and a laboratory teaching assistant. He also taught organic chemistry laboratories as an undergraduate at Whittier College. His teaching connects core biology concepts to health and everyday life, such as teaching hormone regulation through diabetes and enzymes and metabolic pathways through antidepressants.
+Dr. Tuma has taught introductory biology at the University of Georgia for both majors and non-majors, serving as an invited guest instructor in large-enrollment lecture courses, a laboratory instructor of record, and a laboratory teaching assistant. He also taught organic chemistry laboratories as an undergraduate at Whittier College. His teaching connects core biology concepts to health and everyday life, such as teaching hormone regulation through diabetes and enzymes and metabolic pathways through antidepressants.
 
 </section>
 

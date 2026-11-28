@@ -4,17 +4,14 @@ title: Home
 permalink: /
 
 banner:
-  image: banner-manoa.jpg
-  alt: A rainbow over Mānoa Valley, Oʻahu
-  credit: >
-    Photo: <a href="https://commons.wikimedia.org/wiki/File:Rainbow_over_Manoa_Valley.jpg">Rainbow over Mānoa Valley</a>
-    by Fritzarnold2001, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+  image: banner-diamondhead.jpg
+  alt: Diamond Head rising above Waikīkī Beach, Honolulu
 
 profile:
   image: headshot.jpg
   credential: PhD
   position: >
-    Postdoctoral Researcher<br>
+    Postdoctoral Research Associate<br>
     Department of Native Hawaiian Health<br>
     John A. Burns School of Medicine<br>
     University of Hawaiʻi at Mānoa
@@ -24,7 +21,7 @@ social: true
 
 ---
 
-Trevor is currently a postdoctoral researcher in the Department of Native Hawaiian Health at the John A. Burns School of Medicine, University of Hawaiʻi at Mānoa.
+Trevor is currently a postdoctoral research associate in the Department of Native Hawaiian Health at the John A. Burns School of Medicine, University of Hawaiʻi at Mānoa.
 
 Trevor received his B.A. with honors and a double major in Biology and Environmental Science from Whittier College in 2018, and his Ph.D. in Forest Biology from the Warnell School of Forestry & Natural Resources at the University of Georgia in 2023. Trained as a tree biotechnologist, he shifted his focus to generating knowledge on how educational environments can best support the growth of students. He then completed his first postdoctoral position as a National Science Foundation STEM Education Postdoctoral Research Fellow in the Department of Biochemistry & Molecular Biology at the University of Georgia. In his current position at the John A. Burns School of Medicine, he studies how artificial intelligence can be used to help address physician workforce shortages in rural communities, work that brings his expertise in training and career pathways to one of the most pressing challenges facing health care today.
 

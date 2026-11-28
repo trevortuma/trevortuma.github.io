@@ -39,8 +39,9 @@ only installed on GitHub's build server), so you do not need to install it.
    (`Last, First and Last, First`), `journal`, `year`, `month`, `volume`, `number`,
    `pages`, and `doi`. Your name is bolded automatically.
 3. PDF: save the file to `assets/pdf/papers/` and add `pdf = {papers/FileName.pdf}`.
-   Supplemental materials: `supp = {papers/FileName_supplement.pdf}`. Either field can
-   also be a full `https://` link. Only post PDFs whose license allows it.
+   Supplemental materials: `supp = {papers/FileName_supplement.pdf}`. For several files,
+   separate them with `;` (Excel files are labeled "Supplemental Data (Excel)").
+   Either field can also be a full `https://` link. Only post PDFs whose license allows it.
 4. Preprint: add `preprint = {true}` and use the server name as `journal`
    (e.g., `bioRxiv`). When it is published, update the entry and remove `preprint`.
 

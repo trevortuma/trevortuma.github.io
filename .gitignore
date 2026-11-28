@@ -11,3 +11,5 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# Publisher versions that may not be posted publicly
+assets/pdf/papers/_NOT-PUBLISHED_*
