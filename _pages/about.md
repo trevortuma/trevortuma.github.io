@@ -1,29 +1,45 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
-subtitle: 
 
 profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Biology Education Researcher</p>
-    <p>Department of Biochemistry & Molecular Biology</p>
-    <p>University of Georgia</p>
+  image: headshot.jpg
+  credential: PhD
+  position: >
+    Postdoctoral Researcher<br>
+    Department of Native Hawaiian Health<br>
+    John A. Burns School of Medicine<br>
+    University of Hawaiʻi at Mānoa
 
-news: true # includes a list of news items
-social: true # includes social icons at the bottom of the page
+# Text links shown under the biography (edit or remove as needed)
+links:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=rJ6KVd8AAAAJ
+  - name: ORCID
+    url: https://orcid.org/0009-0004-3916-3437
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/trevor-tuma-phd-416448b2
+  - name: GitHub
+    url: https://github.com/trevortuma
+  - name: Contact
+    url: /contact/
 ---
 
-Trevor is currently a post-doctoral research associate in the Department of Biochemistry & Molecular Biology at the University of Georgia. 
+I study how relationships and learning environments shape who thrives in science. My research draws on organizational, social, and educational psychology to understand how mentoring relationships, instructors, and educational environments influence students' learning, career development, motivation, persistence, and well-being in STEM.
 
-Trevor received his B.A. with honors and a double major in Biology and Environmental Science from Whittier College in 2018, and his Ph.D. in Forest Biology from the Warnell School of Forestry & Natural Resources at the University of Georgia in 2023. Trained as a tree biotechnologist, he has shifted his focus to generating knowledge on how educational environments can best support the growth of students. With support from the National Science Foundation and the National Institutes of Health, his research examines the individual, interpersonal, contextual, and systemic variables that support or hinder students' career decision-making, well-being, achievement, and persistence in Science, Technology, Engineering, and Mathematics (STEM) fields. 
+Much of my work focuses on mentoring in research training. I have examined what makes mentoring relationships work, how and why they go wrong, and how to measure the full range of students' mentoring experiences. I also develop and test interventions that help students and faculty build more productive mentoring relationships. A second line of work examines how students' motivation, social networks, and classroom experiences relate to their decisions to pursue and persist in STEM careers.
 
-His research applies theory and methods from organizational, social, and educational psychology to STEM education, with the goals of enhancing career development, fostering inclusive excellence, and elevating the well-being of students in STEM fields. His research utilizes a variety of study designs (e.g., longitudinal, experimental, descriptive, measurement development) and both quantitative (e.g., structural equation modeling, multilevel modeling) and qualitative (e.g., interviews, content analysis) methodological approaches.
+I use a range of study designs, including longitudinal studies, randomized field experiments, measure development, and qualitative interviews. I analyze data with structural equation modeling, multilevel modeling, and content analysis. I publish in journals read by life scientists, educators, and education researchers so that findings can inform how we train the next generation of scientists. I also serve as a Monitoring Editor for *CBE—Life Sciences Education*.
 
-Dr. Tuma's research has been published in multiple peer-reviewed biology and biology education journals, and has resulted in numerous presentations at the Society for the Advancement of Biology Education Research (SABER), the American Education Research Association (AERA), and Understanding Interventions (UI) that Broaden Participation in Science Careers Conferences. In addition to scholarly publications, his research has also received attention from outlets such as Inside Higher Ed, The Chronicle of Evidence-Based Mentoring, and Science Magazine. 
+Before joining the University of Hawaiʻi, I completed my PhD at the University of Georgia, where my doctoral research spanned tree biotechnology and biology education and was supported by an NSF Graduate Research Fellowship. I then continued at the University of Georgia as an NSF STEM Education Postdoctoral Research Fellow. I earned my BA in Biology and Environmental Science from Whittier College.
 
-Outside of academia, you can find him hiking and backpacking the Appalachian trail, spending time with his dog, eating chocolate, and practicing hot bikram and vinyasa yoga. 
+Outside of research, I enjoy hiking, spending time with my dog, and practicing hot and vinyasa yoga.
 
+<h2 class="home-section">Research interests</h2>
+
+- [Mentoring relationships in research training]({{ '/research/#mentoring' | relative_url }})
+- [Motivation and career development in STEM]({{ '/research/#motivation' | relative_url }})
+- [Instructional environments and student learning]({{ '/research/#instruction' | relative_url }})
+- [Interventions in higher education]({{ '/research/#interventions' | relative_url }})
+- [Measurement and research methods]({{ '/research/#measurement' | relative_url }})

@@ -1,65 +1,55 @@
 ---
 layout: page
-title: consulting
 permalink: /consulting/
-description: I offer research design and statistical consulting in the following areas.
+title: Consulting
+description: >
+  I work with programs, departments, and research teams in higher education
+  that want to evaluate their efforts, strengthen mentoring, or analyze
+  educational data. I offer consulting in three areas.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+nav_order: 4
 ---
 
-<!-- pages/projects.md -->
-<div class="consulting">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+<section class="research-area" markdown="1">
 
-{% else %}
+## Educational program evaluation
 
-<!-- Display projects without categories -->
+I help programs plan and carry out evaluations of educational and research training efforts, such as undergraduate research programs, training grants, and course reforms. Support can include developing evaluation plans and logic models, selecting or developing surveys and interview protocols, collecting and analyzing data, and writing evaluation reports for funders and stakeholders.
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+</section>
 
-  <!-- Generate cards for each project -->
+<section class="research-area" markdown="1">
 
-{% if page.horizontal %}
+## Mentoring professional development
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+I design and facilitate evidence-based professional development for faculty, postdoctoral researchers, and graduate students who mentor others in research. I am a trained facilitator of the *Entering Mentoring* curriculum from the Center for the Improvement of Mentored Experiences in Research (CIMER). I have led sessions for training grant programs, research experiences for undergraduates, and graduate school mentoring programs. Topics include:
+
+- Aligning expectations in mentoring relationships
+- Navigating conflict in mentoring relationships
+- Preventing negative mentoring experiences
+- Supporting trainee well-being
+
+Sessions can be tailored to the audience, format (in person or virtual), and length.
+
+</section>
+
+<section class="research-area" markdown="1">
+
+## Study design and statistical analysis of educational data
+
+I consult on the design and analysis of research on teaching, learning, and student development. This includes:
+
+- Study design for survey, longitudinal, and experimental research in education
+- Survey development and measurement validity
+- Quantitative analysis, including structural equation modeling and multilevel modeling
+- Reproducible statistical code for analyzing educational data
+
+</section>
+
+<section class="research-area" markdown="1">
+
+## Get in touch
+
+If you are interested in working together, please [contact me]({{ '/contact/' | relative_url }}) with a short description of your project, timeline, and goals.
+
+</section>

@@ -1,0 +1,7 @@
+# Local-preview overrides (not used by GitHub Actions).
+# ImageMagick is only installed on the GitHub build server; skipping it locally
+# avoids "convert: command not found" errors. The live site still gets
+# responsive images.
+url: http://localhost:4000
+imagemagick:
+  enabled: false

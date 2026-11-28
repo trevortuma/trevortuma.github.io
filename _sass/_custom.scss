@@ -1,0 +1,439 @@
+/*******************************************************************************
+ * Site-specific styles for trevortuma.github.io
+ * Loaded last (see assets/css/main.scss), so these override the al-folio theme.
+ *
+ * To change the accent color, edit --site-accent below.
+ ******************************************************************************/
+
+:root {
+  --site-text: #1f2328; // dark charcoal body text
+  --site-text-muted: #57606a; // secondary text (publication details)
+  --site-accent: #2b5c8a; // muted scientific blue (7:1 contrast on white)
+  --site-accent-dark: #1d4266; // hover/focus
+  --site-accent-tint: #eef3f8; // faint blue background behind titles
+  --site-rule: #e3e6ea; // thin dividers
+
+  --global-bg-color: #ffffff;
+  --global-text-color: var(--site-text);
+  --global-text-color-light: var(--site-text-muted);
+  --global-theme-color: var(--site-accent);
+  --global-hover-color: var(--site-accent-dark);
+  --global-divider-color: var(--site-rule);
+  --global-footer-text-color: var(--site-text-muted);
+  --global-footer-link-color: var(--site-text-muted);
+}
+
+$sans: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+/* ---------- Base typography ---------- */
+
+html {
+  font-size: 17px;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--site-text);
+  font-family: $sans;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar,
+.post-title,
+.post-description {
+  font-family: $sans;
+}
+
+a {
+  color: var(--site-accent);
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: var(--site-accent-dark);
+    text-decoration: underline;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 2px;
+}
+
+article p,
+article li,
+article dd {
+  line-height: 1.65;
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+  max-width: $max-content-width;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+body.fixed-top-nav {
+  padding-top: 64px;
+}
+
+div[role="main"] {
+  min-height: 70vh;
+  padding-bottom: 2.5rem;
+}
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+  opacity: 1;
+  border-bottom: 1px solid var(--site-rule);
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.navbar.navbar-light {
+  .navbar-brand {
+    font-weight: 600 !important;
+    font-size: 1.1rem;
+    color: var(--site-text);
+    letter-spacing: 0.01em;
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    color: var(--site-text);
+    font-size: 0.98rem;
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+
+    &:hover {
+      color: var(--site-accent);
+      text-decoration: none;
+    }
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: var(--site-accent);
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-collapse .navbar-nav {
+    padding: 0.5rem 0;
+  }
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link {
+    padding: 0.4rem 0;
+  }
+}
+
+/* ---------- Page headers ---------- */
+
+.post-header {
+  margin-bottom: 2rem;
+}
+
+.post-title {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.75rem;
+}
+
+.post-description {
+  color: var(--site-text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 0;
+  max-width: 42em;
+}
+
+article h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+}
+
+/* ---------- Homepage ---------- */
+
+.home-intro {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+.home-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.home-photo {
+  flex: 0 0 240px;
+  margin: 0.5rem 0 0;
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+  }
+}
+
+.home-name {
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.home-position {
+  color: var(--site-text-muted);
+  font-size: 1.02rem;
+  line-height: 1.5;
+  margin-bottom: 1.75rem;
+}
+
+.home-bio {
+  p {
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+  }
+}
+
+h2.home-section {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--site-rule);
+}
+
+.home-links {
+  list-style: none;
+  padding: 1.25rem 0 0;
+  margin: 2rem 0 0;
+  border-top: 1px solid var(--site-rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+}
+
+@media (max-width: 767.98px) {
+  .home-intro {
+    flex-direction: column-reverse;
+    gap: 1.25rem;
+  }
+  .home-photo {
+    flex-basis: auto;
+    width: 160px;
+  }
+}
+
+/* ---------- Research, consulting, teaching ---------- */
+
+.research-area {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--site-rule);
+
+  &:first-of-type {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+  }
+}
+
+.related-pubs {
+  color: var(--site-text-muted);
+  font-size: 0.93rem;
+  margin-bottom: 0;
+}
+
+.teaching-list {
+  dt {
+    font-weight: 600;
+    margin-top: 1rem;
+  }
+  dd {
+    margin-bottom: 0;
+    color: var(--site-text);
+  }
+}
+
+/* ---------- Publications ---------- */
+
+.pubs-intro {
+  color: var(--site-text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+.publications {
+  margin-top: 1.5rem;
+
+  h2.bibliography {
+    color: var(--site-text);
+    text-align: left;
+    font-size: 1.35rem;
+    font-weight: 600;
+    border-top: 1px solid var(--site-rule);
+    padding-top: 1.25rem;
+    margin-top: 1.75rem;
+    margin-bottom: 1rem;
+  }
+
+  ol.bibliography {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 1.4rem;
+    }
+  }
+}
+
+.pub {
+  scroll-margin-top: 90px;
+}
+
+.pub-title {
+  margin-bottom: 0.2rem;
+  line-height: 1.45;
+
+  a,
+  span {
+    font-family: $mono;
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--site-accent);
+    background-color: var(--site-accent-tint);
+    padding: 0.1em 0.3em;
+    border-radius: 2px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  a:hover,
+  a:focus {
+    color: var(--site-accent-dark);
+    text-decoration: underline;
+  }
+}
+
+.pub-authors {
+  font-size: 0.97rem;
+  line-height: 1.5;
+  color: var(--site-text);
+
+  .pub-self {
+    font-weight: 700;
+  }
+}
+
+.pub-venue {
+  font-size: 0.93rem;
+  color: var(--site-text-muted);
+
+  em {
+    color: var(--site-text-muted);
+  }
+}
+
+.pub-preprint {
+  color: var(--site-text-muted);
+  font-size: 0.85rem;
+  font-style: normal;
+  margin-left: 0.5rem;
+  padding-left: 0.5rem;
+  border-left: 1px solid var(--site-rule);
+}
+
+.pub-links {
+  font-size: 0.9rem;
+  margin-top: 0.15rem;
+
+  .pub-sep {
+    color: var(--site-text-muted);
+    margin: 0 0.5rem;
+  }
+}
+
+.pub:target .pub-title a {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 2.5rem;
+
+  h2 {
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  address {
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+
+  .map iframe {
+    width: 100%;
+    height: 380px;
+    border: 1px solid var(--site-rule) !important;
+  }
+}
+
+.plain-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    margin-bottom: 0.2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    .map iframe {
+      height: 300px;
+    }
+  }
+}
+
+/* ---------- Footer ---------- */
+
+footer.sticky-bottom {
+  border-top: 1px solid var(--site-rule);
+  color: var(--site-text-muted);
+  font-size: 0.85rem;
+  padding-top: 1.75rem;
+  padding-bottom: 1.75rem;
+
+  a {
+    color: var(--site-text-muted);
+    text-decoration: underline;
+  }
+}
