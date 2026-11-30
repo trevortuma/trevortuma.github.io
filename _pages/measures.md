@@ -101,7 +101,6 @@ These measures can help programs, departments, and institutions understand stude
 - **Focus on programs, not individual mentors.** Use results to make structural changes, such as setting shared expectations, offering mentor training, or adjusting workload and recognition for mentoring. Avoid judging individual mentors from a small number of student responses.
 - **Do not use scores for high-stakes decisions.** Cut scores and score interpretations for rewarding or sanctioning mentors have not been established. Using scores this way could also expose students to retaliation or discourage faculty from mentoring.
 - **Look at the full profile of scores.** Patterns across dimensions, for example strong psychosocial support but limited accessibility, are often more useful for planning than a single overall score.
-- **Check the measures in your own data.** Report reliability for your sample, and interpret results in light of your students and context.
 
 Questions about using the measures, or interested in support with evaluation? [Get in touch]({{ '/contact/' | relative_url }}).
 

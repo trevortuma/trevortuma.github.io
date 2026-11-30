@@ -54,7 +54,6 @@ I consult on the design and analysis of research on teaching, learning, and stud
 - Study design for survey, longitudinal, and experimental research in education
 - Survey development and measurement validity
 - Quantitative analysis, including structural equation modeling and multilevel modeling
-- Reproducible statistical code for analyzing educational data
 
 </section>
 

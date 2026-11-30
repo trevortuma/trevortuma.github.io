@@ -10,14 +10,10 @@ nav_order: 2
 
 ## Overview
 
-<figure class="research-figure right">
-  <img src="{{ '/assets/img/photos/overview.jpg' | relative_url }}" alt="A student reading at a table in a quiet study space" loading="lazy">
-</figure>
-
-Dr. Tuma's research examines how relationships and social interactions shape students' learning and success in STEM. On the path to a science career, students make many decisions, from whether to go to office hours or join a research lab to whether to stay in a major or pursue a PhD. These decisions depend on more than ability. The mentors who guide students' research, the instructors who teach their courses, and the peers and family members who advise them can draw students toward science or push them away. His work studies these relationships in undergraduate courses, undergraduate research experiences, and doctoral training, and how they shape students' motivation, well-being, and persistence. It focuses on three goals:
+Many students come to college ready to succeed in science, yet some leave their major, switch fields, or choose careers outside of science for reasons that have little to do with their abilities. On the path to a science career, students make many decisions, from whether to ask a question in class or join a research lab to whether to stay in a major or pursue a PhD. Dr. Tuma's research examines how relationships and social interactions shape these decisions, and with them students' learning and success in STEM. The mentors who guide students' research, the instructors who teach their courses, and the peers and family members who advise them can draw students toward science or push them away. His work studies these relationships in undergraduate courses, undergraduate research experiences, and doctoral training. It focuses on three goals:
 
 1. Understand how relationships with mentors, instructors, peers, and family shape students' motivation, learning, well-being, and educational and career decisions.
-2. Develop and test practical interventions that help students and faculty build more productive relationships.
+2. Develop and test practical interventions that help students and faculty build more productive mentoring and learning relationships.
 3. Develop rigorous measures and methods for studying relationships and their consequences as they unfold over time.
 
 </section>
@@ -53,7 +49,7 @@ Students' beliefs about their abilities and the value of science shape whether t
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#rosenzweig2026twopaths' | relative_url }}">Rosenzweig et al., 2026</a> ·
 <a href="{{ '/publications/#zajic2026currency' | relative_url }}">Zajic et al., 2026</a> ·
-<a href="{{ '/publications/#joseph2026blackwomen' | relative_url }}">Joseph et al., in press</a> ·
+<a href="{{ '/publications/#joseph2026blackwomen' | relative_url }}">Joseph et al., 2026</a> ·
 <a href="{{ '/publications/#tuma2025family' | relative_url }}">Tuma et al., 2025</a></p>
 
 </section>
