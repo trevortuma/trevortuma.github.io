@@ -82,7 +82,7 @@ Working with doctoral students and faculty in the life sciences, Dr. Tuma develo
 
 <p class="related-pubs">Related work:
 <a href="{{ '/publications/#tuma2025seeing' | relative_url }}">Tuma et al., 2025</a> ·
-<a href="{{ '/publications/#tuma2026conflict' | relative_url }}">Tuma et al., in press</a></p>
+<a href="{{ '/publications/#tuma2026conflict' | relative_url }}">Tuma et al., 2026</a></p>
 
 </section>
 
